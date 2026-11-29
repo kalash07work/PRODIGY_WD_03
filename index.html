@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tic Tac Toe Pro</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background-glow"></div>
+
+    <main class="game-container">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="brand">
+                <span class="brand-icon">✦</span>
+                <span>TIC TAC TOE</span>
+                <span class="pro">PRO</span>
+            </div>
+
+            <p class="tagline">
+                Think smart. Play better. Win the game.
+            </p>
+        </header>
+
+
+        <!-- Game Mode -->
+        <section class="mode-section">
+
+            <h2>Choose Game Mode</h2>
+
+            <div class="mode-buttons">
+
+                <button class="mode-btn active"
+                    data-mode="pvp">
+                    👥 Two Players
+                </button>
+
+                <button class="mode-btn"
+                    data-mode="ai">
+                    🤖 Play with AI
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Difficulty -->
+        <section class="difficulty-section" id="difficultySection">
+
+            <label for="difficulty">AI Difficulty</label>
+
+            <select id="difficulty">
+                <option value="easy">Easy</option>
+                <option value="medium" selected>Medium</option>
+                <option value="hard">Impossible</option>
+            </select>
+
+        </section>
+
+
+        <!-- Scoreboard -->
+        <section class="scoreboard">
+
+            <div class="score-card x-card">
+
+                <span class="player-symbol">X</span>
+
+                <h3 id="playerXName">Player X</h3>
+
+                <p class="score" id="scoreX">0</p>
+
+            </div>
+
+
+            <div class="score-card draw-card">
+
+                <span class="player-symbol">=</span>
+
+                <h3>Draws</h3>
+
+                <p class="score" id="scoreDraw">0</p>
+
+            </div>
+
+
+            <div class="score-card o-card">
+
+                <span class="player-symbol">O</span>
+
+                <h3 id="playerOName">Player O</h3>
+
+                <p class="score" id="scoreO">0</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Game Status -->
+        <section class="game-status">
+
+            <span class="status-dot"></span>
+
+            <h2 id="status">
+                Player X's Turn
+            </h2>
+
+        </section>
+
+
+        <!-- Game Board -->
+        <section class="board-container">
+
+            <div class="game-board" id="gameBoard">
+
+                <button class="cell" data-index="0"
+                    aria-label="Cell 1"></button>
+
+                <button class="cell" data-index="1"
+                    aria-label="Cell 2"></button>
+
+                <button class="cell" data-index="2"
+                    aria-label="Cell 3"></button>
+
+                <button class="cell" data-index="3"
+                    aria-label="Cell 4"></button>
+
+                <button class="cell" data-index="4"
+                    aria-label="Cell 5"></button>
+
+                <button class="cell" data-index="5"
+                    aria-label="Cell 6"></button>
+
+                <button class="cell" data-index="6"
+                    aria-label="Cell 7"></button>
+
+                <button class="cell" data-index="7"
+                    aria-label="Cell 8"></button>
+
+                <button class="cell" data-index="8"
+                    aria-label="Cell 9"></button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Game Result -->
+        <div class="result-message" id="resultMessage"
+            aria-live="polite"></div>
+
+
+        <!-- Game Controls -->
+        <section class="controls">
+
+            <button class="restart-btn" id="restartBtn">
+                ↻ Restart Round
+            </button>
+
+            <button class="reset-btn" id="resetBtn">
+                Reset Scores
+            </button>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer class="footer">
+
+            <p>
+                Designed with HTML, CSS & JavaScript
+            </p>
+
+            <p class="footer-small">
+                Challenge your mind. Master the grid.
+            </p>
+
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
